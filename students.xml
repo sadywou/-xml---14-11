@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+    <student id="1">
+        <name>Иванов Иван</name>
+        <group>ИСП-41</group>
+        <averageGrade>4.70</averageGrade>
+    </student>
+    <student id="2">
+        <name>Петрова Анна</name>
+        <group>ИСП-41</group>
+        <averageGrade>4.90</averageGrade>
+    </student>
+    <student id="3">
+        <name>Сидоров Максим</name>
+        <group>ИСП-41</group>
+        <averageGrade>3.80</averageGrade>
+    </student>
+    <student id="4">
+        <name>Кузнецова Мария</name>
+        <group>ИСП-42</group>
+        <averageGrade>4.60</averageGrade>
+    </student>
+    <student id="5">
+        <name>Смирнов Алексей</name>
+        <group>ИСП-42</group>
+        <averageGrade>4.10</averageGrade>
+    </student>
+</students>
